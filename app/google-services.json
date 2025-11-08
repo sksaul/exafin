@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "5097210437",
+    "project_id": "examenfinal-d2dc9",
+    "storage_bucket": "examenfinal-d2dc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5097210437:android:6c20fa7872ccb2713c592c",
+        "android_client_info": {
+          "package_name": "Exa_finap.r02"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsAPe1bkQhe_ZDZmjooabD4nP-xXtMX3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
